@@ -1,0 +1,26 @@
+{
+  "manifest_version": 3,
+  "name": "This Women Does Not Exist",
+  "version": "1.0.0",
+  "description": "Detects faces of women on webpages and generates unfiltered predictions",
+  "permissions": [
+    "activeTab",
+    "scripting"
+  ],
+  "host_permissions": [
+    "<all_urls>"
+  ],
+  "content_scripts": [
+    {
+      "matches": ["<all_urls>"],
+      "js": ["content.js"],
+      "css": ["styles.css"],
+      "run_at": "document_idle"
+    }
+  ],
+  "background": {
+    "service_worker": "background.js"
+  }
+}
+
+
