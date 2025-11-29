@@ -1,4 +1,4 @@
-# Reality Check - Local Testing Guide
+# ThisWomanDoesNotExist - Local Testing Guide
 
 ## Prerequisites
 
